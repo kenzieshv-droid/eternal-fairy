@@ -1,2 +1,2 @@
-# eternal-fairy
-Eternal Fairy Online Multiplayer Game
+# obelisk
+OBELISK Online Multiplayer Game
